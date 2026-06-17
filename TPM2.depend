@@ -1,0 +1,51 @@
+# depslib dependency file v1.0
+1780990492 source:d:\universidad\eda 2\tpm2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"tipos.h"
+	"RAL.h"
+	"archivo.h"
+	"costos.h"
+
+1780990341 source:d:\universidad\eda 2\tpm2\ral.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"RAL.h"
+	"archivo.h"
+	"costos.h"
+	"tipos.h"
+
+1780990217 d:\universidad\eda 2\tpm2\ral.h
+	<stdio.h>
+	"tipos.h"
+	"costos.h"
+
+1780985291 d:\universidad\eda 2\tpm2\tipos.h
+
+1780990239 d:\universidad\eda 2\tpm2\archivo.h
+	<stdio.h>
+	"tipos.h"
+	"costos.h"
+	"RAL.h"
+
+1780990408 source:d:\universidad\eda 2\tpm2\archivo.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"archivo.h"
+	"costos.h"
+
+1780990357 source:d:\universidad\eda 2\tpm2\costos.c
+	<stdio.h>
+	"costos.h"
+
+1780990228 d:\universidad\eda 2\tpm2\costos.h
+
+1780990256 source:d:\universidad\eda 2\tpm2\tipos.c
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	"tipos.h"
+
